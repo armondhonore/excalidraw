@@ -1,0 +1,8 @@
+application:
+  name: excalidraw
+  pods:
+  - name: app
+    image: excalidraw/excalidraw:latest
+    path: /
+    servicePorts:
+    - 80
