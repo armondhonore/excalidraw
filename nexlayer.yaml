@@ -2,7 +2,7 @@ application:
   name: excalidraw
   pods:
   - name: app
-    image: excalidraw/excalidraw:latest
+    image: mirror.gcr.io/excalidraw/excalidraw:latest
     path: /
     servicePorts:
     - 80
